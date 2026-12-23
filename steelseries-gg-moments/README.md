@@ -1,6 +1,12 @@
-# SteelSeries GG: Moments editor crash while scrubbing
+# SteelSeries GG Moments crash fix: "Oops! Something went wrong" when scrubbing a clip
 
-Unofficial fix for the "Oops" error screen that appears when you drag the cursor along the timeline of a clip in the Moments editor.
+Unofficial fix for the error screen that appears when you drag the cursor along the timeline of a clip in the Moments editor.
+
+## Symptoms
+
+- You open a clip in the SteelSeries GG Moments editor and drag the cursor (playhead) quickly along the timeline.
+- The editor closes and shows "Oops! Something went wrong." In French: "Oups ! Quelque chose s'est mal passé."
+- The underlying error is React error 185, "Maximum update depth exceeded".
 
 Tested on SteelSeries GG 126.0.0, Windows 11, on one PC.
 

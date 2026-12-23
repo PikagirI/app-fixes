@@ -4,7 +4,7 @@ Unofficial fixes for bugs I run into in the apps I use. Each folder covers one a
 
 | App | Bug | Folder |
 |---|---|---|
-| SteelSeries GG 126.0.0 | Moments editor crashes while scrubbing a clip | [steelseries-gg-moments](steelseries-gg-moments/) |
+| SteelSeries GG 126.0.0 | Moments editor crashes with "Oops! Something went wrong" while scrubbing a clip | [steelseries-gg-moments](steelseries-gg-moments/) |
 
 The vendors did not make or endorse these fixes. This repository holds scripts only, never the vendors' applications. The scripts modify files installed on your PC, so read them before running them.
 
