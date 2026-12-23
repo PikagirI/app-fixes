@@ -6,3 +6,7 @@ node_modules/
 *.key
 cle.txt
 secrets*
+last-result.txt
+*.asar
+*.exe
+*.dll
